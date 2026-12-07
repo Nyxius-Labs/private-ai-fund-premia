@@ -1,0 +1,45 @@
+
+## 10.2139/ssrn.6621378
+The 425× Premium and the 85:1 Discount Are the Same Trade: A Partition Framework for Pricing Chinese AI Equity Across Private and Public Markets
+Wilson L Yang | [[2026]]
+&lt;p&gt;This paper documents and explains a simultaneous pricing anomaly in the 2026 global market for Chinese frontier artificial intelligence (AI) equity. In private markets, DeepSeek is raising its first external funding round at approximately $10 billion, against OpenAI’s post-money valuation of $852 billion — an 85-to-1 ratio applied to two companies the 2026 Stanford AI Index places 2.7 percentage points apart on capability benchmarks. In public markets, MiniMax trades on the Hong Kong Stock Exchange at a price-to-sales (P/S) multiple of approximately 425× on its $79 million 2025 revenue against a $33.6 billion market capitalisation, while OpenAI’s private round implies roughly 35× sales, Anthropic’s 13×, and Nvidia’s public-market multiple is approximately 26×. The same asset class — Chinese frontier AI — is priced at a 91 percent discount in one venue and an order-of-magnitude premium in another, at the same moment in time. I argue that neither market is in error: they are pricing different objects, because they are populated by different buyers operating under non-overlapping mandates. I develop a framework — the Partition Map — that sorts the global AI equity space into four quadrants by asset class and access venue, each with a distinct dominant pricing pool. I isolate the mechanism producing the global-private quadrant’s discount, which I term the Mandate Discount, and document its construction through 2025 via systematic 13F-visible withdrawal of U.S. institutional capital (Appaloosa, Bridgewater, Scion). I argue that the public-market premium is produced by a closed pricing loop in which scarcity dynamics dominate. The paper specifies convergence conditions, testable predictions, and three realistic bridging mechanisms — Middle Eastern sovereign capital, Stock Connect expansion, and privatisation followed by A-share relisting. I acknowledge a bidirectional causality: the partition is not only an effect of capital withdrawal but also a cause of further withdrawal, producing a self-fulfilling equilibrium.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;
+
+## 10.2139/ssrn.5381902
+Retail Access to Private Markets
+Benjamin Bates | [[2025]]
+(no abstract in Crossref)
+
+## 10.2139/ssrn.5346980
+Private Markets for the People? Or Just More People for Private Markets?
+Ludovic Phalippou | [[2025]]
+&lt;p&gt;&lt;span&gt;I examine the push to expand private equity access to retail investors, often described as “democratization.” I argue that this shift exposes individuals to high fees, opaque structures, and misleading performance metrics. Without strong governance and transparency, this is not democratization but exploitation. I highlight the risks embedded in current product design and call on advisors and regulators to provide better safeguards.&lt;/span&gt;&lt;/p&gt;
+
+## 10.2139/ssrn.6682718
+The Most Wanted Exposure: LP Allocation Intent and Unicorn AI Deal Concentration in Private Markets
+Daniel Sandberg; Ilja Hauerhof | [[2026]]
+&lt;div&gt;
+ Capital is flooding into AI, with no end in sight. More than 75% of limited partners (LPs) say they plan to deploy capital into&amp;nbsp;&lt;span&gt;AI over the next 12 months, in stark contrast to blockchain at 18%. LP demand for AI exposure is broad-based: endowments,&amp;nbsp;&lt;/span&gt;&lt;span&gt;wealth managers and family offices are all leaning in. But scalable exposure is narrowing. Global AI investment jumped&amp;nbsp;&lt;/span&gt;&lt;span&gt;115% year over year in 2025 to $235 billion, with 82% of the incremental dollars coming from rounds of at least $1&amp;nbsp;&lt;/span&gt;&lt;span&gt;billion. AI is the most wanted exposure in private markets.&amp;nbsp; It's also becoming the hardest to access without paying up.&lt;/span&gt;
+&lt;/div&gt;
+&lt;div&gt;
+ &lt;br&gt;
+&lt;/div&gt;
+
+## 10.64240/803bc03188
+SpaceX IPO: Musk's $1.75 Trillion Valuation and the Limits of Market Discipline
+David Offenberg | [[2026]]
+Does the SpaceX IPO reveal a structural breakdown in how public markets price founder-controlled companies?
+
+## 10.2139/ssrn.6972818
+Perpetual Futures for Stocks: The SpaceX Pre-IPO Market
+Aditya Gupta; Nicholas G. Polson | [[2026]]
+Robert Shiller proposed perpetual futures in 1993 to create derivative markets for assets that are illiquid or whose price cannot be observed directly, such as single family homes, human capital, and the consumer price index. The crypto markets later built the instrument for a different reason and with a different funding rule. We give a single no arbitrage result that nests both designs: the perpetual price is the present value of a benchmark flow discounted at the funding rate, so the funding rule chooses both the benchmark and the discount. We give a random time change representation in which the price is the expected spot at the first event of a clock whose intensity is the funding rate, use it to show that stochastic volatility moves the basis only through the carry, so a volatility risk premium and not volatility itself can break the peg, read price discovery as the convergence of a Doob martingale driven by a stochastic approximation, and give a segmented market equilibrium that makes the pre listing premium structural rather than behavioural. The June 2026 SpaceX pre-IPO market is the first large scale realization of the idea for an equity claim, and we find that the perpetual consensus forecast the secondary clearing price more accurately than the bookbuilt offer. We close with other equity applications.
+
+## 10.2139/ssrn.7442133
+Active Flow Management of Closed-end Funds
+Mark Anthony Peterson | [[2026]]
+It is often assumed that after the IPO, closed-end funds do not issue or redeem shares. However, an examination of the annual reports of closed-end funds finds that seasoned funds frequently transact with investors. We find: (1) funds holding more liquid assets have greater flows; (2) there is a positive relation between past premiums and net flows; and (3) future premiums are negatively related to net flows, but those flows are a part of a premium correction mechanism and not a passive correlate of mean reversion. These results are consistent with funds actively managing flows through opportunistic transactions.
+
+## 10.2139/ssrn.6524419
+Liquid Claims on Illiquid Assets: The Economics of Retail Access to Private Markets Preliminary and incomplete
+Michael Ewens; Jacob Faber | [[2026]]
+Expanding access to retirement accounts for alternative investments requires delivering illiquid returns to small-balance investors without compromising valuation integrity or liquidity. This paper studies the intermediation process using 110 registered interval and tender offer funds ($100B AUM, 2015-2024) that offer periodic liquidity rather than the full-horizon lockups of traditional drawdown vehicles. At the fund level, the performance gap between these vehicles and institutional drawdown peers averages approximately 130 basis points per quarter. A factor decomposition attributes roughly one-third of the gap to fees and a larger share to imperfect replication of the private-market return stream; liquidity buffers (8-15% of NAV) contribute at the margin. The funds hold an average of 76% illiquid assets, but valuations are frequently stale, with 40% of trading days recording zero NAV changes. Approximately 40% of interval funds face excess repurchase demand in a given quarter. At the asset level, however, the private investments held by these funds generate IRRs comparable to those of same-vintage institutional peers while distributing significantly more cash. This wedge between fund and asset performance suggests that imperfect private-market exposure reflects some selection toward more liquid, distribution-friendly investments. Overall, fees, cash drag, and selection toward more liquid assets each contribute to the structural cost of wrapping illiquid strategies in a periodic-liquidity vehicle.

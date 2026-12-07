@@ -1,0 +1,43 @@
+fund,asof,company,weight_pct,source,confidence
+DXYZ,2025-06-30,SpaceX,51.9,wayback destiny.xyz/tech100 capture 20250909072537 (% of portfolio),H
+DXYZ,2025-06-30,OpenAI,6.9,wayback 20250909072537,H
+DXYZ,2025-06-30,Anthropic,0,not in holdings table,H
+DXYZ,2025-09-30,SpaceX,23.3,wayback 20251210125426,H
+DXYZ,2025-09-30,OpenAI,5.5,wayback 20251210125426,H
+DXYZ,2025-09-30,Anthropic,0,not in holdings table,H
+DXYZ,2025-12-31,SpaceX,16.2,wayback 20260215074815,H
+DXYZ,2025-12-31,OpenAI,2.1,wayback 20260215074815,H
+DXYZ,2025-12-31,Anthropic,0,not in top-holdings table,M
+DXYZ,2026-03-31,SpaceX,14.5,wayback 20260522201420,H
+DXYZ,2026-03-31,OpenAI,5.8,wayback 20260522201420,H
+DXYZ,2026-03-31,Anthropic,18.1,wayback 20260522201420,H
+DXYZ,2026-06-30,SpaceX,10.6,wayback 20261030084557,H
+DXYZ,2026-06-30,OpenAI,2.6,wayback 20261030084557,H
+DXYZ,2026-06-30,Anthropic,14.4,wayback 20261030084557,H
+DXYZ,2026-09-30,SpaceX,8.3,destiny.xyz via fund_nav_sources.md,H
+DXYZ,2026-09-30,OpenAI,12.9,destiny.xyz via fund_nav_sources.md,H
+DXYZ,2026-09-30,Anthropic,20.9,destiny.xyz via fund_nav_sources.md,H
+VCX,2026-03-31,Anthropic,16.5,N-CSR via crowdfundedwealth.com,M
+VCX,2026-03-31,OpenAI,12.4,N-CSR via crowdfundedwealth.com,M
+VCX,2026-03-31,SpaceX,4.0,N-CSR via crowdfundedwealth.com,M
+VCX,2026-06-30,Anthropic,22.4,Q2 SOI: SaxeCap VIII 16.5 + AI Access 12 5.9,H
+VCX,2026-06-30,OpenAI,10.6,"Q2 SOI says 10-20%; midpoint of Q1 and Q3 values (interpolated)",L
+VCX,2026-06-30,SpaceX,3.4,"Q2 SOI says 2-5%; midpoint of Q1 and Q3 values (interpolated)",L
+VCX,2026-09-30,Anthropic,21.4,N-CSRS via crowdfundedwealth.com,M
+VCX,2026-09-30,OpenAI,8.8,N-CSRS via crowdfundedwealth.com,M
+VCX,2026-09-30,SpaceX,2.8,N-CSRS via crowdfundedwealth.com,M
+RVI,2026-03-31,Anthropic,0,annual report: no AI-lab holdings,H
+RVI,2026-03-31,OpenAI,0,OpenAI bought 2026-04-17,H
+RVI,2026-03-31,SpaceX,0,SpaceX bought after IPO,H
+RVI,2026-06-30,Anthropic,0,semi-annual report,H
+RVI,2026-06-30,OpenAI,11.0,$75.0M / $682M net assets (my arithmetic),M
+RVI,2026-06-30,SpaceX,1.0,50000 SPCX shares (semi-annual report),M
+RVI,2026-09-30,Anthropic,0,semi-annual report,H
+RVI,2026-09-30,OpenAI,9.4,semi-annual report,H
+RVI,2026-09-30,SpaceX,1.0,semi-annual report,H
+RVII,2026-09-30,Anthropic,0,no AI labs (RVII intro),H
+RVII,2026-09-30,OpenAI,0,no AI labs,H
+RVII,2026-09-30,SpaceX,0,no AI labs,H
+RVI,2026-04-17,Anthropic,0,semi-annual report,H
+RVI,2026-04-17,OpenAI,11.0,"OpenAI bought 2026-04-17 for $75.0M; / $682M Q2 net assets (my arithmetic)",M
+RVI,2026-04-17,SpaceX,0,SpaceX bought after IPO,H

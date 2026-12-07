@@ -1,0 +1,19 @@
+fund,asof,nav_ps,published,source,confidence
+DXYZ,2025-03-31,6.31,2025-06-13,"Q1'25 results release (Business Wire 2025-06-13): NAV $6.31, from $6.44 at 2024-12-31",H
+DXYZ,2025-06-30,6.92,2025-08-08,424B5 filed 2025-08-08 (snippet; first public filing found with this NAV),M
+DXYZ,2025-09-30,11.37,2025-11-05,Q3'25 results release; 424B3 filed 2025-11-05,H
+DXYZ,2025-12-31,19.93,2026-02-11,SEC XBRL N-CSRS (19.93; press release says 19.97); published date = 424B3 2026-02-11,H
+DXYZ,2026-03-31,24.56,2026-05-11,SEC XBRL N-2ASR 2026-05-26; 424B3 2026-05-11,H
+DXYZ,2026-06-30,34.30,2026-08-28,SEC XBRL N-CSRS filed 2026-08-28,H
+DXYZ,2026-09-30,38.32,2026-11-16,Q3'26 results release; 424B3 filed 2026-11-16,H
+RVI,2026-03-06,24.15,2026-03-06,"IPO NAV: $658M at IPO excluding underwriter fee (rvi_q1_2026_update.pdf) / 27,247,215 shares (annual report; includes partial over-allotment, so approximate)",M
+RVI,2026-03-31,24.05,2026-06-05,RVI annual report (N-CSR filed 2026-06-05),H
+RVI,2026-06-30,25.02,2026-08-21,CEFConnect / Q3 update PDF ($682M); NPORT-P filed 2026-08-21,M
+RVI,2026-09-30,29.20,2026-11-20,RVI semi-annual report dated 2026-11-20 (N-CSRS filed 2026-11-24),H
+RVII,2026-06-30,23.95,2026-09-28,SEC XBRL 10-Q filed 2026-09-28 (first filing with this value),H
+RVII,2026-08-13,25.00,2026-08-13,IPO at $25.00 on 2026-08-13 (Renaissance; sharecount notice); per-share value = offer price,M
+RVII,2026-09-30,23.21,2026-11-12,SEC XBRL 10-Q filed 2026-11-12,H
+VCX,2026-03-02,18.26,2026-03-09,SC TO-I/A filed 2026-03-09 (acc. 0001213900-26-025076): tender NAV as of 2026-03-02 = $18.26; the NAV public when VCX listed,H
+VCX,2026-03-31,18.97,2026-06-01,SEC XBRL (424B2/N-2ASR HighestPriceOrBidNav Q2) + N-CSR filed 2026-06-02 per fund_nav_sources.md; published date = NPORT-P filing,H
+VCX,2026-06-30,21.70,2026-08-28,Q2 schedule of investments PDF (fundrise.com) and SEC XBRL N-2ASR 2026-09-09 (tag swapped with SharePrice),H
+VCX,2026-09-30,22.33,2026-11-27,N-CSRS filed 2026-11-27 via crowdfundedwealth.com,M
